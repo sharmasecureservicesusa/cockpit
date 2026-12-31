@@ -1,9 +1,5 @@
 name: urls-check
-on:
-  schedule:
-    - cron: '0 4 * * *'
-  # can be run manually on https://github.com/cockpit-project/cockpit/actions
-  workflow_dispatch:
+on: workflow_dispatch
 jobs:
   urls-check:
     runs-on: ubuntu-latest
