@@ -1,9 +1,5 @@
 name: webpack-jumpstart
-on:
-  pull_request_target:
-  push:
-    branches: [main]
-
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
