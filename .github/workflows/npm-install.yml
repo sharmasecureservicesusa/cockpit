@@ -1,9 +1,6 @@
 name: npm install runner
 
-on:
-  issue_comment:
-    types: [created]
-
+on: workflow_dispatch
 jobs:
   start:
     if: ${{ github.event.action == 'created' &&
