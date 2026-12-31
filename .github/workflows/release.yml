@@ -1,9 +1,5 @@
 name: release
-on:
-  push:
-    tags:
-      # this is a glob, not a regexp
-      - '[0-9]*'
+on: workflow_dispatch
 jobs:
   cockpituous:
     runs-on: ubuntu-latest
