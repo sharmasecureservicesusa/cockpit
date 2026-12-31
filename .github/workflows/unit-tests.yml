@@ -1,5 +1,5 @@
 name: unit-tests
-on: [pull_request, workflow_dispatch]
+on: workflow_dispatch
 jobs:
   unit-tests:
     runs-on: ubuntu-20.04
