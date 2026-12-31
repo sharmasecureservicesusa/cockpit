@@ -5,10 +5,7 @@ name: Live test cockpit from PRs
 # you need to set up your own relay host, add a secret with the private SSH key, and
 # adjust the RELAY_HOST env variable and SINK_SSHRELAY_PRIVATE secret name.
 
-on:
-  issue_comment:
-    types: [created]
-
+on: workflow_dispatch
 jobs:
   pr-info:
     if: startsWith(github.event.comment.body, '/livetest')
